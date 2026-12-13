@@ -3,4 +3,4 @@ name = "almide_editors"
 version = "0.3.0"
 
 [dependencies]
-almide_grammar = { git = "https://github.com/almide/almide-grammar" }
+almide_grammar = { git = "https://github.com/almide/almide-grammar", tag = "v0.2.0" }

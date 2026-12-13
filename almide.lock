@@ -1,3 +1,3 @@
 # almide.lock — auto-generated, do not edit
 
-almide_grammar = { git = "https://github.com/almide/almide-grammar", ref = "main", commit = "123530693e4bc6a13788c7af1468a42c8338e2b7" }
+almide_grammar = { git = "https://github.com/almide/almide-grammar", ref = "v0.2.0", commit = "0dbae3d57f4764af10aaf8850795f224050a453e", sum = "h1:B9oITJtmZe37XMIOaoPV6Z2BYt0aB0FKXKUaHbiOANc=" }
