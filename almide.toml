@@ -1,6 +1,7 @@
 [package]
 name = "almide_editors"
 version = "0.3.0"
+repository = "https://github.com/almide/vscode-almide"
 
 [dependencies]
 almide_grammar = { git = "https://github.com/almide/almide-grammar" }
